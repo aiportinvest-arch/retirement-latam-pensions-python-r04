@@ -1,0 +1,20 @@
+cl RV   칸  9 better                         일치
+cl MIX  칸  9 better                         일치
+cl W2   칸  9 worse (depends on assumption)  일치
+mx RV   칸 10 better                         일치
+mx MIX  칸 10 better                         일치
+mx W2   칸 10 better                         일치
+pe RV   칸  9 better                         일치
+pe MIX  칸  9 better                         일치
+pe W2   칸  9 not distinguishable (depends on assumption) 일치
+pe LUMP 칸  9 better                         일치
+co RV   칸  9 better                         일치
+co MIX  칸  9 better                         일치
+co W2   칸  9 better                         일치
+
+페루 W2 묶음 20개: 평균 0.0830%p, 반폭 0.0056%p
+다시 만든 구간 [0.0774, 0.0886]
+파일의 구간   [0.0774, 0.0886]
+전체 경로 점추정 0.0828 %p
+
+합성 자료 시험: PASS | 같은 분포 20번 중 구분 안 됨 20

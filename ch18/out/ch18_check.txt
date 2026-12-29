@@ -1,0 +1,18 @@
+전략별 65세 이전 주식 비중(25/60/65세)
+  default          [0.45, 0.1, 0.0]
+  6040             [0.6, 0.6, 0.6]
+  aggressive_fixed [0.8, 0.8, 0.8]
+  deposit          [0.0, 0.0, 0.0]
+
+칸               65세 잔고 비  CE 차이   판정
+base_local         -38.8%     -8.13  worse
+base_usd           -28.6%     -1.74  worse
+d0.015_local       -35.6%     -6.45  worse
+d0.045_local       -41.9%    -10.23  worse
+mortalt_local      -38.8%     -8.22  worse
+mortalt_usd        -28.6%     -1.73  worse
+scale0.75_local    -51.4%     -8.64  worse
+scale0.75_usd      -38.7%     -1.87  worse
+
+합친 판정: {'verdict': 'worse', 'robust': True, 'label': 'worse'}
+저장된 판정: {'verdict': 'worse', 'robust': True, 'label': 'worse'}

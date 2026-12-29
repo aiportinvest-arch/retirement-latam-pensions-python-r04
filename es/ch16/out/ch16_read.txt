@@ -1,0 +1,13 @@
+cl A n=5 1.0% / 8.1%
+cl B n=5 4.2% / 7.4%
+cl C n=5 5.6% / 15.2%
+cl D n=5 9.3% / 12.8%
+cl E n=5 10.9% / 15.4%
+cl funds 5  max|d| 0.0e+00
+mx Inicial n=10 max-min 60.0% (file 60.0%)
+mx fee 0.02%p -> 0.48%
+pe fund 3 n=4 years=13 max-min 115.3% (file 115.3%)
+co CONSERVADOR  n=4  13.4% coincide True
+co MODERADO     n=4  46.8% coincide True
+co MAYOR        n=4  26.8% coincide True
+co RETIRO       n=4  23.1% coincide True

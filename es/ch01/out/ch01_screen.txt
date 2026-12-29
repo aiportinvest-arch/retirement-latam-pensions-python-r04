@@ -1,0 +1,18 @@
+estado final | generado 2026-10-08
+tablas 52 | países 6
+cl Chile : cap. 3, 5
+mx México : cap. 4, 6
+pe Perú : cap. 8, 9
+co Colombia : cap. 10
+ar Argentina : cap. 13
+br Brasil : cap. 14
+cl tasa real 2.78% renta vitalicia 6.07% retiro programado p_min 57%
+mx tasa real 4.57% renta vitalicia 7.91% retiro programado p_min 64%
+pe tasa real 4.805% renta vitalicia 7.63% retiro programado p_min 34%
+co tasa real 5.25% renta vitalicia 8.03% retiro programado p_min 69%
+1 Una renta vitalicia real dio más ingreso ajustado por riesgo que…
+2 La ruta de inversión por defecto terminó por detrás de un 60/40 …
+3 Los rendimientos pasados de las administradoras difirieron mucho…
+Chile RV -> mejor
+Chile MIX -> mejor
+Chile W2 -> peor (depende del supuesto)

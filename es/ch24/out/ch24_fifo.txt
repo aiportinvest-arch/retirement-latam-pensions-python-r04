@@ -1,0 +1,6 @@
+lote años retiro gananc. tasa  imp.
+ 1    4a   121.55  21.55  30%  6.47
+ 2    3a   104.73  14.26  30%  4.28
+Retiro 226.28, ganancia 35.81 (el aporte no paga impuesto)
+Regresiva: neto 0.953
+Progresiva (tasa 27.5%): neto 0.956

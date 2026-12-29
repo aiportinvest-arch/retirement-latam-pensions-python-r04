@@ -1,0 +1,7 @@
+saldo a los 65 (aporte anual 1, mercado ficticio)
+            p10     p50     p90
+default    60.8    90.9   140.2
+fixed60    61.6   111.1   211.2
+diferencia en p50 -18%
+ancho p90-p10: default 79, fixed60 150
+peso medio en acciones al acumular 38.6%

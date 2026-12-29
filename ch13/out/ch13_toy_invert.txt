@@ -1,0 +1,4 @@
+single root 0.795  root=0.795 
+two roots          root=1.15 
+flat 0.02          root=None flat
+positive, rising   root=None moves away (no crossing)

@@ -1,0 +1,9 @@
+clear gain [+0.355, +0.447]%p better
+tiny gain  [+0.011, +0.073]%p better
+clear loss [-0.442, -0.347]%p worse
+
+better
+not distinguishable
+not distinguishable
+worse
+worse (depends on assumption)

@@ -1,0 +1,11 @@
+regl     CE propio  arch. faltan.   p10   p50   p90
+RP    2.32%  2.32%  2.32%  0.173%  4.02  5.07  6.11
+RV    6.07%  6.07%  6.07%  0.000%  6.07  6.07  6.07
+MIX   5.29%  5.29%  5.29%  0.000%  5.05  5.57  6.09
+W2    2.22%  2.22%  2.22%  0.044%  3.79  4.00  4.00
+
+trayectorias con años bajo 3% hasta los 110 / p_min ponderado por supervivencia
+  RP   cortas 100.0%  peso en CE 100.0%  p_min  57.4%
+  RV   cortas   0.0%  peso en CE   0.0%  p_min 100.0%
+  MIX  cortas   0.0%  peso en CE   0.0%  p_min 100.0%
+  W2   cortas  47.0%  peso en CE  64.0%  p_min  94.1%

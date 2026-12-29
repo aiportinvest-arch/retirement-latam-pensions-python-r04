@@ -1,0 +1,9 @@
+r_real 0.0278  months 264
+price now 16.4775  file 16.4775
+RP   CE 2.324%  p_min 0.574  max|d| 4.1e-06
+RV   CE 6.069%  p_min 1.000  max|d| 0.0e+00
+MIX  CE 5.289%  p_min 1.000  max|d| 1.0e-07
+W2   CE 2.216%  p_min 0.941  max|d| 1.1e-06
+RV   better | flips [] | match True
+MIX  better | flips [] | match True
+W2   worse (depends on assumption) | flips ['r+0.01_local'] | match True

@@ -1,0 +1,13 @@
+ctry      q65     q85    e65    S85    S95  e65 .85 raw file
+cl    0.00950  0.0692  20.35  0.558  0.173    21.75 match
+     base=qx_cl_wpp2024  alt=qx_cl_wpp2024_x085
+mx    0.01546  0.0999  17.41  0.429  0.081    18.74 match
+     base=qx_mx_wpp2024  alt=qx_mx_wpp2024_x085
+pe    0.01263  0.0774  19.12  0.503  0.138    20.52 match
+     base=qx_pe_wpp2024  alt=qx_pe_wpp2024_x085
+co    0.01067  0.1040  18.20  0.467  0.072    19.41 match
+     base=qx_co_wpp2024  alt=qx_co_wpp2024_x085
+Chile q[99..101]: 0.2351 0.2864 0.2864
+flat from age 100: True
+Chile m life expectancy at 65 19.23
+Chile f life expectancy at 65 21.35

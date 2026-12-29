@@ -1,0 +1,7 @@
+same seed twice        : same
+same seed, order swapped: different
+seed raised by 1       : different
+first 8 months: [29, 30, 31, 32, 33, 34, 45, 46]
+spec hash          : bb565462525d32c2
+key order changed  : bb565462525d32c2
+one value changed  : a0015b708c39f5f3

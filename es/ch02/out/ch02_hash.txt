@@ -1,0 +1,7 @@
+primer hash          6a41cfef40945b47
+claves en otro orden 6a41cfef40945b47 | líneas 1
+solo cambia load     c0b30299e58e6963
+  se detiene: especificación sin sellar c0b30299e58e6963
+solo cambia verdict  cccb66dc7dc7c0ab
+  se detiene: especificación sin sellar cccb66dc7dc7c0ab
+la original pasa     6a41cfef40945b47

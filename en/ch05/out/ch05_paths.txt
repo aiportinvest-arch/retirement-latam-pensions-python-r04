@@ -1,0 +1,8 @@
+paths x years (10000, 46) | same seed equal: True | other seed equal: False
+RP  CE 0.02324 saved 0.02324 p_min 0.574
+RV  CE 0.06069 saved 0.06069 p_min 1.000
+MIX CE 0.05289 saved 0.05289 p_min 1.000
+W2  CE 0.02216 saved 0.02216 p_min 0.941
+RV - RP +0.03745 [+0.03733, +0.03756] better gap 1e-07
+MIX - RP +0.02965 [+0.02960, +0.02969] better gap 4e-08
+W2 - RP -0.00108 [-0.00128, -0.00082] worse gap 5e-08

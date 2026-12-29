@@ -1,0 +1,19 @@
+25 registros: huella igual 22, distinta 0, sin archivo 3
+
+cl 2004-08~2026-07 264 meses huecos 0
+   CCUSSP02CLM650N - otra fuente desde 2023-12
+   CHLCPIALLMINMEI - otra fuente desde 2024-01
+   short rate - 19 meses arrastrados
+   CPIAUCSL - interpolado ['2025-10']
+
+mx 2001-08~2026-08 301 meses huecos 0
+   IRLTLT01MXM156N - 66 meses arrastrados
+   short rate - 18 meses arrastrados
+   CPIAUCSL - interpolado ['2025-10']
+
+pe 2005-06~2026-08 255 meses huecos 0
+   CPIAUCSL - interpolado ['2025-10']
+
+co 2003-02~2026-07 282 meses huecos 0
+   COLCPALTT01IXOBM - otra fuente desde 2025-05
+   CPIAUCSL - interpolado ['2025-10']

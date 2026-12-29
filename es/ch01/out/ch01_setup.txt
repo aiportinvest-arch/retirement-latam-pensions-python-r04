@@ -1,0 +1,7 @@
+cl Chile    2004-08~2026-07 264 meses 22.0 años dividendo 3.0% semilla 20260930
+mx México   2001-08~2026-08 301 meses 25.1 años dividendo 2.0% semilla 20260929
+pe Perú     2005-06~2026-08 255 meses 21.2 años dividendo 3.0% semilla 20261001
+co Colombia 2003-02~2026-07 282 meses 23.5 años dividendo 3.0% semilla 20261002
+Chile 25 años: fondo B, acciones 55%, pesos [0.275, 0.275, 0.45, 0.0]
+Chile 40 años: fondo C, acciones 38%, pesos [0.19, 0.19, 0.62, 0.0]
+Chile 60 años: fondo D, acciones 20%, pesos [0.1, 0.1, 0.8, 0.0]

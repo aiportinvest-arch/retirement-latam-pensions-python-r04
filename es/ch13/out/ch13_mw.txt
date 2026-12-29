@@ -1,0 +1,18 @@
+vara de la mediana: MW = p50 de RP x factor justo
+cl justo 15.693 p50 5.066% -> MW 0.795 (arch. 0.795)
+   MW 0.95 -> precio 16.519, precio base (load 5%) 16.477
+mx justo 12.043 p50 6.081% -> MW 0.732 (arch. 0.732)
+   MW 0.95 -> precio 12.677, precio base (load 5%) 12.646
+vara CE: cruce de RV - RP (invierte las curvas p4 guardadas)
+cl RV_minus_RP           raíz none  igual True
+cl RV_minus_W4a_matched  raíz 0.500 igual True
+   RV-RP en MW 0.40: +0.22 pp
+mx RV_minus_RP           raíz none  igual True
+mx RV_minus_W4a_matched  raíz 0.469 igual True
+   RV-RP en MW 0.40: +0.90 pp
+pe RV_minus_RP           raíz none  igual True
+pe RV_minus_W4a_matched  raíz none  igual True
+   RV-RP en MW 0.40: +1.77 pp
+co RV_minus_RP           raíz none  igual True
+co RV_minus_W4a_matched  raíz 0.465 igual True
+   RV-RP en MW 0.40: +0.61 pp

@@ -1,0 +1,22 @@
+muestra 2003-02 2026-07 pago de la renta 8.03%
+RV   dif. guardada 5.2832% recalculada 5.2832%
+MIX  dif. guardada 4.3743% recalculada 4.3743%
+W2   dif. guardada 0.3354% recalculada 0.3354%
+Celdas donde el 4% fijo no es mejor: ['age60_local_rep', 'pub0.02_local_rep']
+
+Ruta por defecto - 60/40 (veces el aporte anual)
+  base_local        -2.86 worse  saldo -20.0%
+  base_usd          -1.25 worse  saldo -27.2%
+  d0.015_local      -1.97 worse  saldo -16.2%
+  d0.045_local      -4.03 worse  saldo -23.7%
+  mortalt_local     -2.88 worse  saldo -20.0%
+  mortalt_usd       -1.23 worse  saldo -27.2%
+  scale0.75_local   -3.57 worse  saldo -28.7%
+  scale0.75_usd     -1.52 worse  saldo -37.9%
+  pathb_local       -2.29 worse  saldo -9.5%
+  pathb_usd         -1.02 worse  saldo -13.8%
+Veredicto unido: worse
+
+Rendimiento real anual (acc. EE. UU.; acc. locales; bono 10a; corto)
+  Colombia: +6.9% +9.3% +5.3% +1.6%
+  EE. UU. largo: +7.2% +7.2% +1.2% -0.2%

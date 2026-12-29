@@ -1,0 +1,11 @@
+rule     CE    own   file   short   p10   p50   p90
+RP    2.32%  2.32%  2.32%  0.173%  4.02  5.07  6.11
+RV    6.07%  6.07%  6.07%  0.000%  6.07  6.07  6.07
+MIX   5.29%  5.29%  5.29%  0.000%  5.05  5.57  6.09
+W2    2.22%  2.22%  2.22%  0.044%  3.79  4.00  4.00
+
+Paths with a year under 3% by age 110 / survival-weighted p_min
+  RP   short paths 100.0%  CE weight share 100.0%  p_min  57.4%
+  RV   short paths   0.0%  CE weight share   0.0%  p_min 100.0%
+  MIX  short paths   0.0%  CE weight share   0.0%  p_min 100.0%
+  W2   short paths  47.0%  CE weight share  64.0%  p_min  94.1%

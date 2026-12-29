@@ -1,0 +1,6 @@
+Afore balance 2
+  A: age62 0.70 age68 0.78 age75 0.78 mean 0.77 below0.5 none
+  B: age62 0.70 age68 0.00 age75 1.24 mean 1.01 below0.5 65-69
+Afore balance 5
+  A: age62 0.70 age68 0.91 age75 0.91 mean 0.87 below0.5 none
+  B: age62 0.70 age68 0.70 age75 1.24 mean 1.10 below0.5 69-69

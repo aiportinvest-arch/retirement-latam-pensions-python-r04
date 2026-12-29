@@ -1,0 +1,8 @@
+edad  programado  fijo 4%  modo 95.5%
+  65       7.21%    4.00%       4.14%
+  75       4.40%    4.00%       4.02%
+  85       2.22%    4.00%       3.92%
+  95       0.69%    4.00%       3.85%
+95.5%, primer año a mano: 0.955*4.00% + 0.045*7.21% = 4.14%
+Mediana de los 10 primeros años: 4.08%
+Retiro programado en 60/40, a los 75: 6.19%

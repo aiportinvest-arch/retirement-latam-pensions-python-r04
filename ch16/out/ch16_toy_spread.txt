@@ -1,0 +1,14 @@
+tight (가상 5곳): median 4.20%
+   max-min: dr 0.40%p -> balance +10.4%
+   p75-p25: dr 0.20%p -> balance +5.1%
+one outlier (가상): median 4.20%
+   max-min: dr 1.90%p -> balance +59.9%
+   p75-p25: dr 0.20%p -> balance +5.1%
+wide (가상 10곳): median 3.33%
+   max-min: dr 2.25%p -> balance +71.3%
+   p75-p25: dr 1.12%p -> balance +30.9%
+같은 1%p 차이가 가운데값에 따라 주는 잔고 차이
+   r 0%: +22.8%
+   r 2%: +25.4%
+   r 4%: +27.8%
+   r 6%: +29.8%

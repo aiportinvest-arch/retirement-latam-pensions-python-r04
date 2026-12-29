@@ -1,0 +1,4 @@
+una raíz 0.795     raíz=0.795 
+dos raíces         raíz=1.15 
+plana 0.02         raíz=None plana
+positiva, sube     raíz=None se aleja (sin cruce)

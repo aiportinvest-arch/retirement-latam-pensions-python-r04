@@ -1,0 +1,27 @@
+líneas del registro 22 | hashes distintos 22
+amend1.json           48faf102816d38d2 sellada
+p4/p4.json            169238e3b2325270 sellada
+p4/p4_draft.json      7956047f1ea050cc no registrada
+p4/posthoc_rev1.json  178f6f9a99dd0c50 sellada
+p4/posthoc_rev2.json  ac4962a1a18274b3 sellada
+q1.json               46947a04851692f1 sellada
+q2.json               8f38e9d2a90c96ec sellada
+q3.json               d26320049a9dc350 sellada
+q4.json               99bbea6e53e2dd84 sellada
+q5.json               aaaae6e7d1b9f275 sellada
+samples.json          57783ec167d67dc4 sellada
+v2/brq1.json          67e36613f68a8392 sellada
+v2/cq1.json           825142d97a13d4bb sellada
+v2/cq2.json           72a0a3a9def5d642 sellada
+v2/pq1.json           1c0d36813123efa8 sellada
+v2/pq2.json           953c87ddfe78e3c8 sellada
+v2/pq3.json           6d0a53ba8c22aa3b sellada
+v2/q3x.json           7c21852bc4e075b4 sellada
+v2/q5x.json           5d655eed40e8364c sellada
+v2/samples2.json      8cd538733a549f50 sellada
+
+cl/q1/results.json    samples+q1+amend1 -> True
+mx/q1/results.json    samples+q1+amend1 -> True
+v2/pe/q1.json         samples2+pq1 -> True
+v2/co/q1.json         samples2+cq1 -> True
+v2/brq1.json          brq1 -> True

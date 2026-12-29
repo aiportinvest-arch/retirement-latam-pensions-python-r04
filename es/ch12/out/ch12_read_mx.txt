@@ -1,0 +1,19 @@
+meses 301 -> 235 (quitados 66)
+base_local    W2-RP +0.914 pp  arch +0.914  RP p_min 0.637
+nogap_local   W2-RP +0.857 pp  arch +0.857  RP p_min 0.662
+pub0.02_local W2-RP -0.506 pp  arch -0.506  RP p_min 0.880
+celda          RV     MIX    W2   (dif. de CE, pp)
+base_local      5.50   4.24   0.91
+d0.005_local    5.54   4.25   0.89
+d0.035_local    5.46   4.23   0.93
+r-0.01_local    4.64   3.73   0.68
+r+0.01_local    6.34   4.73   1.12
+load0.00_local  5.89   4.45   0.91
+load0.10_local  5.14   4.05   0.91
+s0.85_local     5.15   4.06   0.91
+s0.70_local     4.78   3.86   0.91
+mortalt_local   5.20   4.03   0.76
+nogap_local     5.38   4.22   0.86
+age60_local     4.67   3.64   0.43
+pub0.02_local   3.50   2.34  -0.51
+better

@@ -1,0 +1,20 @@
+cl RV   celdas  9 better                         igual
+cl MIX  celdas  9 better                         igual
+cl W2   celdas  9 worse (depends on assumption)  igual
+mx RV   celdas 10 better                         igual
+mx MIX  celdas 10 better                         igual
+mx W2   celdas 10 better                         igual
+pe RV   celdas  9 better                         igual
+pe MIX  celdas  9 better                         igual
+pe W2   celdas  9 not distinguishable (depends on assumption) igual
+pe LUMP celdas  9 better                         igual
+co RV   celdas  9 better                         igual
+co MIX  celdas  9 better                         igual
+co W2   celdas  9 better                         igual
+
+Perú W2, 20 lotes: media 0.0830 pp, semiancho 0.0056 pp
+intervalo rearmado  [0.0774, 0.0886]
+intervalo en archivo [0.0774, 0.0886]
+estimación puntual total 0.0828 pp
+
+prueba sintética: PASS | misma distribución, no se distingue de 20: 20

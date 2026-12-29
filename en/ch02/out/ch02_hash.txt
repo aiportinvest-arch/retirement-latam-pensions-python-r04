@@ -1,0 +1,7 @@
+first hash        34343e69518e5c2c
+keys reordered    34343e69518e5c2c | registry lines 1
+only load changed 9e893fdff04a9293
+  stopped: specification not sealed 9e893fdff04a9293
+only verdict changed 020b6e9c17dbd6fb
+  stopped: specification not sealed 020b6e9c17dbd6fb
+original passes   34343e69518e5c2c

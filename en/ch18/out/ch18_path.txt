@@ -1,0 +1,12 @@
+Balance at 65 (multiples of the yearly contribution)
+  fixed 60/40        109.1
+  default path        88.1  (-19.3%)
+  75% of limits       80.3  (-26.4%)
+
+age  default equity  60/40
+ 25             45%    60%
+ 45             45%    60%
+ 59             45%    60%
+ 60             10%    60%
+ 64             10%    60%
+ 65            cash    60%

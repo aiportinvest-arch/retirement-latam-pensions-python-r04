@@ -1,0 +1,7 @@
+mortalidad inventada: 65 años 0.01  85 años 0.0669
+    s esperanza   S(85)   S(95)  factor
+ 1.00     20.41   0.559   0.181  15.376
+ 0.85     21.79   0.611   0.236  16.087
+ 0.70     23.48   0.667   0.307  16.921
+largo de S 47  último valor 0.0
+con el producto: S(2) = 0.97911338 = 0.97911338

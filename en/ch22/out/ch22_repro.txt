@@ -1,0 +1,9 @@
+inflation RV  +0.0585~+0.0590 better
+inflation MIX +0.0411~+0.0415 better
+inflation W2  +0.0022~+0.0044 better
+fx        RV  +0.0549~+0.0555 better
+fx        MIX +0.0419~+0.0423 better
+fx        W2  +0.0099~+0.0124 better
+largest gap from the stored intervals 2.4e-07
+cumulative prices (10y): median 1.54 p90 1.63 max 1.85
+pesos per dollar (10y): median 1.27 p90 1.89 max 4.63

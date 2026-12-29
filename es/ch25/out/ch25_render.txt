@@ -1,0 +1,5 @@
+RV | +3.70%p [3.69, 3.71] | mejor
+  -> Renta vitalicia RV | +3.70%p [3.69, 3.71] | mejor
+Renta vitalicia(RV) | sin dato | —
+  -> Renta vitalicia(RV) | sin dato | —
+¿Las cifras quedan iguales?: sí

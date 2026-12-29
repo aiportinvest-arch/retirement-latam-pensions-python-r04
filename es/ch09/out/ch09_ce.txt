@@ -1,0 +1,5 @@
+regla     media     CE  p_min faltan.
+A plana   5.00%  5.00% 100.0%  0.000%
+B dispar  5.31%  3.67%  65.0%  0.125%
+C piso    4.89%  0.77%  55.0%  0.688%
+CE de B con peso 1/2 en lugar de 2/3: 4.04%

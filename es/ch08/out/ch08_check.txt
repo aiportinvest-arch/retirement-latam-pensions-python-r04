@@ -1,0 +1,12 @@
+Chile, trayectorias 10000 años 46
+regl  p_min  agota     65     85 archivo
+RP    57.4%   0.0%  6.37%  3.91% dif p_min 4.1e-06
+RV   100.0%   0.0%  6.07%  6.07% dif p_min 0.0e+00
+MIX  100.0%   0.0%  6.22%  4.99% dif p_min 0.0e+00
+W2    94.1%   6.2%  4.00%  4.00% dif p_min 1.1e-06
+
+Perú LUMP (retiro único de 95.5%)
+  p_min            0.991904  archivo 0.991905  dif 1.2e-07
+  p_depleted_surv  0.008281  archivo 0.008281  dif 0.0e+00
+  ce               0.031423  archivo 0.031422  dif 4.8e-07
+  bequest_p50      2.895421  archivo 2.895491  dif 7.0e-05

@@ -1,0 +1,18 @@
+age    (a)    (b)   60/40
+ 30    45%    70%   60%
+ 46    45%    70%   60%
+ 47    45%    65%   60%
+ 49    45%    55%   60%
+ 51    45%    45%   60%
+ 56    45%    45%   60%
+ 57    40%    40%   60%
+ 59    30%    30%   60%
+ 61    20%    20%   60%
+ 65    20%    20%   60%
+reading (a) mean equity, ages 25-64: 41.2%
+reading (b) mean equity, ages 25-64: 56.2%
+
+Balance at 65 (x yearly contribution, made-up returns)
+  60/40       114.7
+  reading a    95.8  (-16.4%)
+  reading b   105.5  (-8.0%)

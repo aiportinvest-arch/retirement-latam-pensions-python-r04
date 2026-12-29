@@ -1,0 +1,7 @@
+status final, 52 tables, 264 rows
+values compared with results 73, mismatches 0
+seal hashes on screen 17, not in registry 0, registry hashes 22
+cl screen 264 months / result file 264 months
+mx screen 301 months / result file 301 months
+pe screen 255 months / result file 255 months
+co screen 282 months / result file 282 months

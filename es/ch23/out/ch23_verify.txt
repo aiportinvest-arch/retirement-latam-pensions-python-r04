@@ -1,0 +1,14 @@
+cl:RV-W4a:matched   5.04~ 5.05 pp
+cl:RV-W4a:4pct      3.72~ 3.75 pp
+mx:RV-W4a:matched   7.00~ 7.01 pp
+mx:RV-W4a:4pct      4.05~ 4.08 pp
+pe:RV-W4a:matched   6.96~ 6.97 pp
+pe:RV-W4a:4pct      5.90~ 5.90 pp
+co:RV-W4a:matched   7.07~ 7.07 pp
+co:RV-W4a:4pct      4.14~ 4.18 pp
+Máxima diferencia con lo guardado 2.8e-17
+Mayor p de Holm 2.3e-39 (los 8 coinciden)
+Repeticiones pedidas (a 2 e.e. de 0): 0
+Archivos de dividendo: cl_local_dm_nat.json, cl_local_dp_nat.json
+Chile d-1.5 RV-W4a(4%) 3.80~3.83 pp
+Chile d+1.5 RV-W4a(4%) 3.64~3.67 pp

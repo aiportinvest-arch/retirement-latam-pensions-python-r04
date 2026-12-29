@@ -1,0 +1,46 @@
+"""results/v2/pe/q2.json 의 잔고 비율과 판정 합치기를 다시 한다."""
+import json
+import os
+import sys
+from pathlib import Path
+
+ROOT = os.environ.get("AIPORT_ROOT")
+if not ROOT:
+    print("연구 코드가 없으면 ch18/out/ 출력을 읽는다")
+    sys.exit(2)
+ROOT = Path(ROOT)
+sys.path.insert(0, str(ROOT / "book_latam" / "experiments"))
+import latam as L  # noqa: E402
+import v2_q2 as Q  # noqa: E402
+
+pe = ROOT / "book_latam" / "results" / "v2" / "pe" / "q2.json"
+d = json.loads(pe.read_text(encoding="utf-8"))
+st = Q.strategies("pe", True)
+print("전략별 65세 이전 주식 비중(25/60/65세)")
+for name, f in st.items():
+    ws = [Q.w_of(f(a)) for a in (25, 60, 65)]
+    eq = [round(float(w[0] + w[1]), 2) for w in ws]
+    print(f"  {name:<17}{eq}")
+C = d["cells"]
+print("\n칸               65세 잔고 비  CE 차이   판정")
+for nm, c in C.items():
+    s = c["strategies"]
+    ratio = s["default"]["B65"]["p50"] / s["6040"]["B65"]["p50"]
+    v = c["default_vs_6040"]
+    print(f"{nm:<17}{ratio - 1:+8.1%}  {v['diff']:8.2f}  "
+          f"{v['verdict']}")
+
+
+def judge(nm):
+    return C[nm]["default_vs_6040"]["verdict"]
+
+
+base = L.combine(judge("base_local"), judge("base_usd"))
+sens = []
+for nm in C:
+    if nm.endswith("_local") and nm != "base_local":
+        other = nm.replace("_local", "_usd")
+        sens.append(L.combine(judge(nm),
+                              judge(other if other in C else "base_usd")))
+print("\n합친 판정:", L.downgrade(base, sens))
+print("저장된 판정:", d["verdict_default_vs_6040"])

@@ -1,0 +1,18 @@
+가운데값 잣대: MW = RP p50 x 공정 계수
+cl fair 15.693 p50 5.066% -> MW 0.795 (file 0.795)
+   MW 0.95 -> price 16.519, 기본 가격(load 5%) 16.477
+mx fair 12.043 p50 6.081% -> MW 0.732 (file 0.732)
+   MW 0.95 -> price 12.677, 기본 가격(load 5%) 12.646
+CE 잣대: RV - RP 영점 (p4 저장 곡선을 다시 역산)
+cl RV_minus_RP           root none  일치 True
+cl RV_minus_W4a_matched  root 0.500 일치 True
+   RV-RP at MW 0.40: +0.22%p
+mx RV_minus_RP           root none  일치 True
+mx RV_minus_W4a_matched  root 0.469 일치 True
+   RV-RP at MW 0.40: +0.90%p
+pe RV_minus_RP           root none  일치 True
+pe RV_minus_W4a_matched  root none  일치 True
+   RV-RP at MW 0.40: +1.77%p
+co RV_minus_RP           root none  일치 True
+co RV_minus_W4a_matched  root 0.465 일치 True
+   RV-RP at MW 0.40: +0.61%p

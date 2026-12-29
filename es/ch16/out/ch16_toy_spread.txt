@@ -1,0 +1,14 @@
+juntas (5 ficticias): mediana 4.20%
+   max-min: dr 0.40 pts -> saldo +10.4%
+   p75-p25: dr 0.20 pts -> saldo +5.1%
+una atípica (ficticia): mediana 4.20%
+   max-min: dr 1.90 pts -> saldo +59.9%
+   p75-p25: dr 0.20 pts -> saldo +5.1%
+dispersas (10 ficticias): mediana 3.33%
+   max-min: dr 2.25 pts -> saldo +71.3%
+   p75-p25: dr 1.12 pts -> saldo +30.9%
+Efecto de 1 punto de diferencia según la mediana
+   r 0%: +22.8%
+   r 2%: +25.4%
+   r 4%: +27.8%
+   r 6%: +29.8%

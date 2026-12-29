@@ -1,0 +1,10 @@
+Casos 108, máxima diferencia 0.0e+00
+Otros ingresos ninguno: progresiva gana 10/12, neto 0.876~1.000
+Otros ingresos medio  : progresiva gana  8/12, neto 0.860~1.000
+Otros ingresos alto   : progresiva gana  1/12, neto 0.829~0.968
+Regresiva, neto (real 4.41%) 0.938~0.966
+Ingreso gravable al mes R$   3000: impuesto R$     0.00
+Ingreso gravable al mes R$   5000: impuesto R$   153.38
+Ingreso gravable al mes R$   6000: impuesto R$   561.52
+Ingreso gravable al mes R$   7350: impuesto R$  1112.52
+Ingreso gravable al mes R$  12000: impuesto R$  2391.27

@@ -1,0 +1,14 @@
+ctry  r_real  fair a   price    file payment
+cl    2.779%  15.693  16.477  16.477   6.07%
+mx    4.575%  12.043  12.646  12.646   7.91%
+pe    4.805%  12.483  13.107  13.107   7.63%
+co    5.249%  11.858  12.451  12.451   8.03%
+
+selection effect s (Chile, price and annual payment)
+  s=1.00  price 16.477  payment  6.07%
+  s=0.85  price 17.263  payment  5.79%
+  s=0.70  price 18.196  payment  5.50%
+
+second yardstick (post hoc): MW that equals the lifetime median
+  cl: RP p50 5.07% x fair a 15.69 = 0.795
+  mx: RP p50 6.08% x fair a 12.04 = 0.732

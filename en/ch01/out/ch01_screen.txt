@@ -1,0 +1,18 @@
+status final | built 2026-10-08
+tables 52 | countries 6
+cl Chile: Ch. 3, 5
+mx Mexico: Ch. 4, 6
+pe Peru: Ch. 8, 9
+co Colombia: Ch. 10
+ar Argentina: Ch. 13
+br Brazil: Ch. 14
+cl real rate 2.78% life annuity 6.07% programmed withdrawal p_min 57%
+mx real rate 4.57% life annuity 7.91% programmed withdrawal p_min 64%
+pe real rate 4.805% life annuity 7.63% programmed withdrawal p_min 34%
+co real rate 5.25% life annuity 8.03% programmed withdrawal p_min 69%
+1 A real life annuity gave more risk-adjusted income than any …
+2 The default investment path ended behind a fixed 60/40.…
+3 The administrator's past returns differed widely, and fees a…
+Chile RV -> better
+Chile MIX -> better
+Chile W2 -> worse (depends on the assumption)

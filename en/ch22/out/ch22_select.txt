@@ -1,0 +1,3 @@
+top-10% price threshold 1.685, paths kept 200
+all paths: +0.00873 to +0.00932 -> better
+high prices: +0.00867 to +0.01047 -> better

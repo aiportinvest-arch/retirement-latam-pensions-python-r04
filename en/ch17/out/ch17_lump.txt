@@ -1,0 +1,8 @@
+age  programmed  fixed4%  95.5%rule
+ 65       7.21%    4.00%      4.14%
+ 75       4.40%    4.00%      4.02%
+ 85       2.22%    4.00%      3.92%
+ 95       0.69%    4.00%      3.85%
+95.5% rule, year 1 by hand: 0.955*4.00% + 0.045*7.21% = 4.14%
+median, first 10 years: 4.08%
+programmed withdrawal held in 60/40, age 75: 6.19%

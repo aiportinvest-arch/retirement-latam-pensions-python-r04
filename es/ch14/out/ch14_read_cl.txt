@@ -1,0 +1,8 @@
+c_ref 11.428  floor 8.571
+default          B65 p50  109.1 (arch  109.1) CE  3.32 p_min 0.05
+6040             B65 p50  179.3 (arch  179.4) CE  7.33 p_min 0.54
+aggressive_fixed B65 p50  239.1 (arch  239.1) CE 10.25 p_min 0.76
+deposit          B65 p50   43.8 (arch   43.8) CE  1.55 p_min 0.00
+diff -4.018 ci [-4.076, -3.966] worse
+misma trayectoria, saldo menor en la ruta: 99.6%
+veredicto guardado: worse

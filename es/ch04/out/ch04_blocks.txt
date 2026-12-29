@@ -1,0 +1,26 @@
+cl 264 meses, dividendo 3.0%
+  US_EQ   nominal  13.02%  real   8.68%  dif. con control 4.5e-06
+  KR_EQ   nominal  12.65%  real   8.33%  dif. con control 0.0e+00
+  KR_BOND nominal   5.64%  real   1.58%  dif. con control 0.0e+00
+  CASH    nominal   4.42%  real   0.41%  dif. con control 0.0e+00
+  CPI     nominal   3.99%  dif. con control 0.0e+00
+mx 301 meses, dividendo 2.0%
+  US_EQ   nominal  12.36%  real   7.61%  dif. con control 4.3e-06
+  KR_EQ   nominal  11.82%  real   7.09%  dif. con control 0.0e+00
+  KR_BOND nominal   8.45%  real   3.86%  dif. con control 0.0e+00
+  CASH    nominal   6.59%  real   2.08%  dif. con control 0.0e+00
+  CPI     nominal   4.42%  dif. con control 0.0e+00
+pe 255 meses, dividendo 3.0%
+  US_EQ   nominal  11.37%  real   7.88%
+  KR_EQ   nominal  17.07%  real  13.41%
+  KR_BOND nominal   7.19%  real   3.83%
+  CASH    nominal   3.97%  real   0.72%
+  CPI     nominal   3.23%
+co 282 meses, dividendo 3.0%
+  US_EQ   nominal  12.24%  real   6.86%
+  KR_EQ   nominal  14.79%  real   9.29%
+  KR_BOND nominal  10.55%  real   5.25%
+  CASH    nominal   6.67%  real   1.56%
+  CPI     nominal   5.03%
+
+3 pp más de dividendo = 0.2500% al mes (= 3% / 12)

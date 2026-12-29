@@ -1,0 +1,18 @@
+age 25 equity 0.6000
+age 40 equity 0.5457
+age 50 equity 0.4641
+age 60 equity 0.2715
+age 65 equity 0.1500
+base_local         B65 p50 154.3 (file 154.3) diff -1.77
+mxscale0.75_local  B65 p50 136.7 (file 136.7) diff -2.18
+이월한 달을 뺀 표본 235 개월, 결과 파일 235
+cell               CE_def CE_6040  p50비  판정
+base_local           4.92    6.69   -16%  worse
+base_usd             2.66    3.95   -24%  worse
+d0.005_local         4.40    5.59   -13%  worse
+d0.035_local         5.53    8.04   -19%  worse
+mortalt_local        4.75    6.53   -16%  worse
+mortalt_usd          2.53    3.81   -24%  worse
+nogap_local          6.45   10.11   -21%  worse
+mxscale0.75_local    4.51    6.69   -26%  worse
+mxscale0.75_usd      2.39    3.95   -36%  worse

@@ -1,0 +1,5 @@
+RV | +3.70 pp [3.69, 3.71] | better
+  -> Life annuity RV | +3.70 pp [3.69, 3.71] | better
+Life annuity (RV) | no value | —
+  -> Life annuity (RV) | no value | —
+Number text unchanged: yes

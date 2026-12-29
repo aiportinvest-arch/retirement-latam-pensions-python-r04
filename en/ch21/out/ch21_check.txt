@@ -1,0 +1,11 @@
+sample 2001-08 2026-08 301 months
+B2 A: CE 0.776 p_min 1.000 income p50 0.777
+B2 B: CE 0.207 p_min 0.033 income p50 0.905
+B2 C: CE 0.277 p_min 0.000 income p50 0.886
+B5 A: CE 0.879 p_min 1.000 income p50 0.893
+B5 B: CE 0.605 p_min 0.668 income p50 1.055
+B5 C: CE 0.634 p_min 0.000 income p50 1.045
+A median: age62 0.700 age68 0.790 age75 0.790 below0.5 none
+B median: age62 0.700 age68 0.000 age75 1.240 below0.5 ages 65-69
+balance 2 B: paths below 0.5 at 62-69: 100.0%
+balance 5 B: paths below 0.5 at 62-69: 36.3%

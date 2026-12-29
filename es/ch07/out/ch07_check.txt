@@ -1,0 +1,14 @@
+país  r_real a justo  precio archivo    pago
+cl    2.779%  15.693  16.477  16.477   6.07%
+mx    4.575%  12.043  12.646  12.646   7.91%
+pe    4.805%  12.483  13.107  13.107   7.63%
+co    5.249%  11.858  12.451  12.451   8.03%
+
+efecto de selección s (Chile, precio y pago anual)
+  s=1.00  precio 16.477  pago  6.07%
+  s=0.85  precio 17.263  pago  5.79%
+  s=0.70  precio 18.196  pago  5.50%
+
+segunda vara (posterior): MW que iguala la mediana de por vida
+  cl: RP p50 5.07% x a justo 15.69 = 0.795
+  mx: RP p50 6.08% x a justo 12.04 = 0.732

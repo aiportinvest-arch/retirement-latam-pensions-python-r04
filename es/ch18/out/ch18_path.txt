@@ -1,0 +1,12 @@
+Saldo a los 65 (veces el aporte anual)
+  60/40 fija            109.1
+  ruta por defecto       88.1  (-19.3%)
+  75% de los límites     80.3  (-26.4%)
+
+edad  acciones en la ruta  60/40
+  25                  45%    60%
+  45                  45%    60%
+  59                  45%    60%
+  60                  10%    60%
+  64                  10%    60%
+  65             efectivo    60%

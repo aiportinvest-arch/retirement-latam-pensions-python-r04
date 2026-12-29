@@ -1,0 +1,7 @@
+made-up mortality: age 65 0.01  age 85 0.0669
+    s life exp   S(85)   S(95)  factor
+ 1.00    20.41   0.559   0.181  15.376
+ 0.85    21.79   0.611   0.236  16.087
+ 0.70    23.48   0.667   0.307  16.921
+length of S 47  last value 0.0
+product check: S(2) = 0.97911338 = 0.97911338

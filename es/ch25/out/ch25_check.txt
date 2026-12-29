@@ -1,0 +1,7 @@
+Estado final, tablas 52, filas 264
+Valores comparados 73, discrepancias 0
+Hashes en pantalla 17, fuera del registro 0, en registro 22
+cl: pantalla 264 meses / resultados 264 meses
+mx: pantalla 301 meses / resultados 301 meses
+pe: pantalla 255 meses / resultados 255 meses
+co: pantalla 282 meses / resultados 282 meses

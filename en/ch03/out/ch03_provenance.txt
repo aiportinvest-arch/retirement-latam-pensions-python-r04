@@ -1,0 +1,19 @@
+25 records: hash match 22, differ 0, file absent 3
+
+cl 2004-08~2026-07 264 months blanks 0
+   CCUSSP02CLM650N - joined to another source from 2023-12
+   CHLCPIALLMINMEI - joined to another source from 2024-01
+   short rate - carried 19 months
+   CPIAUCSL - interpolated ['2025-10']
+
+mx 2001-08~2026-08 301 months blanks 0
+   IRLTLT01MXM156N - carried 66 months
+   short rate - carried 18 months
+   CPIAUCSL - interpolated ['2025-10']
+
+pe 2005-06~2026-08 255 months blanks 0
+   CPIAUCSL - interpolated ['2025-10']
+
+co 2003-02~2026-07 282 months blanks 0
+   COLCPALTT01IXOBM - joined to another source from 2025-05
+   CPIAUCSL - interpolated ['2025-10']

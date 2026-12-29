@@ -1,0 +1,6 @@
+lot held  taken   gain   rate  tax
+ 1    4y  121.55  21.55  30%  6.47
+ 2    3y  104.73  14.26  30%  4.28
+withdrawn 226.28, gain 35.81 (basis is not taxed)
+regressive: after-tax share 0.953
+progressive (marginal 27.5%): after-tax share 0.956

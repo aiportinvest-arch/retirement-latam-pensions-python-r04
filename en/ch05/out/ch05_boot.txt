@@ -1,0 +1,8 @@
+one 36-month path: [236, 237, 238, 239, 240, 241, 242, 243, 141, 142, 143, 144, 20, 21, 22, 23, 24, 25]
+                   [26, 27, 206, 207, 208, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154]
+pieces 9931, mean length 12.08 months
+length  1+ months 1.000  theory 1.000
+length  6+ months 0.645  theory 0.647
+length 12+ months 0.383  theory 0.384
+length 24+ months 0.139  theory 0.135
+same seed, same path: True

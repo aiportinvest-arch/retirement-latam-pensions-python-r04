@@ -1,0 +1,71 @@
+# Check seals, data fingerprints and the Chile base cell (no writes)
+import hashlib
+import json
+import os
+import sys
+import time
+from pathlib import Path
+
+root = os.environ.get("AIPORT_ROOT")
+if not root:
+    print("Without the research code, read "
+          "ch26_repro.txt")
+    sys.exit(2)
+B = Path(root) / "book_latam"
+sys.path.insert(0, str(B / "experiments"))
+import latam as L                      # noqa: E402  (before engine)
+import engine as E                     # noqa: E402
+import mortality as M                  # noqa: E402
+import q1_rp_rv as Q1                  # noqa: E402
+
+
+def load(p):
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+reg = {json.loads(x)["hash"] for x in
+       L.REGISTRY.read_text(encoding="utf-8").splitlines() if x}
+specs = [p for p in sorted((B / "specs").rglob("*.json"))
+         if p.stem != "p4_draft"]
+missing = [p.name for p in specs if L.spec_hash(load(p)) not in reg]
+print(f"1) specs {len(specs)}, not in registry {len(missing)}",
+      " ".join(missing))
+
+prov = load(L.PROVENANCE)
+ok = bad = absent = 0
+for v in prov.values():
+    f = B / v["file"]
+    if not f.exists():
+        absent += 1
+    elif hashlib.sha256(f.read_bytes()).hexdigest() == v["sha256"]:
+        ok += 1
+    else:
+        bad += 1
+print(f"2) data files {len(prov)}: match {ok}, mismatch {bad}, "
+      f"not in bundle {absent}")
+
+t0 = time.time()
+saved = load(B / "results" / "cl" / "q1" / "results.json")
+pr = load(B / "specs" / "q1.json")["pricing"]
+rows = L.build_sample("cl")
+mort = M.base_table("cl")
+S = E.survival(mort["q"]["u"], 65)
+
+
+def cell(seed):
+    g, _ = Q1.growth(rows, seed, 65, L.POST_EQUITY["cl"])
+    return Q1.run_cell(g, S, M.scaled(mort["q"]["u"], pr["selection_s"]["base"]),
+                       65, Q1.r_real_base("cl"), pr["load"]["base"])
+
+
+now, old = cell(L.SEEDS["cl"]), saved["cells"]["base_local"]
+gap = max(abs(now["rules"][k]["ce"] - old["rules"][k]["ce"])
+          for k in Q1.RULES)
+print(f"3) same seed: largest CE gap {gap:.1e}")
+other = cell(L.SEEDS["cl"] + 1)
+for k in ("RV", "MIX", "W2"):
+    a, b = old["vs_RP"][k], other["vs_RP"][k]
+    print(f"   {k:3s} stored {a['diff'] * 100:+.3f} pp, other seed "
+          f"{b['diff'] * 100:+.3f} pp, {b['verdict']}")
+print(f"4) took about {round((time.time() - t0) / 10) * 10:.0f} s"
+      " (nearest 10 s)")

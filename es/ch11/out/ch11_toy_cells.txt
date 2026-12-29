@@ -1,0 +1,9 @@
+cell        pay%  CE diff%p  verdict (ficticio)
+base        5.82       3.45  better
+r-1%p       5.22       2.61  better
+r+1%p       6.43       4.30  better
+load 0      6.11       3.75  better
+load 10     5.55       3.19  better
+load 250    1.75      -0.62  worse
+without load 250  -> better
+all cells         -> better (depends on assumption)

@@ -1,0 +1,7 @@
+1) specs 19, not in registry 0 
+2) data files 25: match 22, mismatch 0, not in bundle 3
+3) same seed: largest CE gap 2.0e-07
+   RV  stored +3.745 pp, other seed +3.745 pp, better
+   MIX stored +2.965 pp, other seed +2.969 pp, better
+   W2  stored -0.108 pp, other seed -0.105 pp, worse
+4) took about 10 s (nearest 10 s)

@@ -1,0 +1,7 @@
+balance at 65 (1 saved a year, made-up market)
+            p10     p50     p90
+default    60.8    90.9   140.2
+fixed60    61.6   111.1   211.2
+p50 difference -18%
+p90-p10 width: default 79, fixed60 150
+average equity share while saving 38.6%

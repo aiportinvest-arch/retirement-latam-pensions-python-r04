@@ -1,0 +1,6 @@
+Saldo Afore 2
+  A: 62a 0.70 68a 0.78 75a 0.78 media 0.77 bajo 0.5: ninguno
+  B: 62a 0.70 68a 0.00 75a 1.24 media 1.01 bajo 0.5: 65~69
+Saldo Afore 5
+  A: 62a 0.70 68a 0.91 75a 0.91 media 0.87 bajo 0.5: ninguno
+  B: 62a 0.70 68a 0.70 75a 1.24 media 1.10 bajo 0.5: 69~69

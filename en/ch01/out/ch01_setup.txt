@@ -1,0 +1,7 @@
+cl Chile    2004-08~2026-07 264 months 22.0 yr div 3.0% seed 20260930
+mx Mexico   2001-08~2026-08 301 months 25.1 yr div 2.0% seed 20260929
+pe Peru     2005-06~2026-08 255 months 21.2 yr div 3.0% seed 20261001
+co Colombia 2003-02~2026-07 282 months 23.5 yr div 3.0% seed 20261002
+Chile age 25: fund B, equity 55%, weights [0.275, 0.275, 0.45, 0.0]
+Chile age 40: fund C, equity 38%, weights [0.19, 0.19, 0.62, 0.0]
+Chile age 60: fund D, equity 20%, weights [0.1, 0.1, 0.8, 0.0]

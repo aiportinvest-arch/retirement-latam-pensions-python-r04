@@ -1,0 +1,7 @@
+1) Especificaciones 19, sin registrar 0 
+2) Datos 25: huella igual 22, distinta 0, no incluidos 3
+3) Misma semilla: máxima diferencia de CE 2.0e-07
+   RV  guardado +3.745 pp, otra +3.745 pp, mejor
+   MIX guardado +2.965 pp, otra +2.969 pp, mejor
+   W2  guardado -0.108 pp, otra -0.105 pp, peor
+4) Tiempo aprox. 10 s (en pasos de 10 s)

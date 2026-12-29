@@ -1,0 +1,41 @@
+"""멕시코 q2: 경로 함수를 대조하고 두 칸을 다시 계산한다."""
+import json
+import os
+import sys
+from pathlib import Path
+
+root = os.environ.get("AIPORT_ROOT")
+if not root:
+    print("연구 코드가 없으면 ch15/out/ 출력을 읽는다")
+    sys.exit(2)
+B = Path(root) / "book_latam"
+sys.path.insert(0, str(B / "experiments"))
+import latam as L  # noqa: E402
+import engine as E  # noqa: E402
+import mortality as M  # noqa: E402
+import q2_default_path as Q2  # noqa: E402
+
+res = json.loads((B / "results/mx/q2/results.json").read_text("utf-8"))
+S = E.survival(M.base_table("mx")["q"]["u"], 65)
+rows = L.build_sample("mx")
+for age in (25, 40, 50, 60, 65):
+    print("age %d equity %.4f" % (age, L.mx_default_equity(age)))
+for name, scale in (("base_local", 1.0), ("mxscale0.75_local", 0.75)):
+    st = Q2.strategies("mx", True, scale)
+    sim = Q2.simulate(rows, L.SEEDS["mx"], S, res["r_tech"], st)
+    now = Q2.summarize(sim, S)
+    old = res["cells"][name]["strategies"]["default"]["B65"]["p50"]
+    x = now["strategies"]["default"]
+    print("%-18s B65 p50 %.1f (file %.1f) diff %.2f" % (
+        name, x["B65"]["p50"], old, now["default_vs_6040"]["diff"]))
+nog = L.drop_carried(rows, L.COUNTRY["mx"]["y10"])
+print("이월한 달을 뺀 표본", len(nog), "개월, 결과 파일",
+      res["nogap_sample"]["months"])
+print("cell               CE_def CE_6040  p50비  판정")
+for nm, c in res["cells"].items():
+    a = c["strategies"]["default"]
+    b = c["strategies"]["6040"]
+    ratio = a["B65"]["p50"] / b["B65"]["p50"] - 1
+    print("%-18s %6.2f %7.2f %5.0f%%  %s" % (
+        nm, a["ce"], b["ce"], ratio * 100,
+        c["default_vs_6040"]["verdict"]))

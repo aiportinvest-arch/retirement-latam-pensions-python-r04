@@ -1,0 +1,9 @@
+inflation RV  +0.0585~+0.0590 mejor
+inflation MIX +0.0411~+0.0415 mejor
+inflation W2  +0.0022~+0.0044 mejor
+fx        RV  +0.0549~+0.0555 mejor
+fx        MIX +0.0419~+0.0423 mejor
+fx        W2  +0.0099~+0.0124 mejor
+Máxima diferencia con lo guardado 2.4e-07
+Precios (x en 10 años): mediana 1.54 p90 1.63 máx 1.85
+Pesos por dólar (x en 10 años): mediana 1.27 p90 1.89 máx 4.63

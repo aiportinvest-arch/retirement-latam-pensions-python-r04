@@ -1,0 +1,9 @@
+una trayectoria de 36 meses:
+[236, 237, 238, 239, 240, 241, 242, 243, 141, 142, 143, 144, 20, 21, 22, 23, 24, 25]
+[26, 27, 206, 207, 208, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154]
+bloques 9931, largo medio 12.08 meses
+largo >=  1 meses 1.000  teoría 1.000
+largo >=  6 meses 0.645  teoría 0.647
+largo >= 12 meses 0.383  teoría 0.384
+largo >= 24 meses 0.139  teoría 0.135
+misma semilla, misma trayectoria: True

@@ -1,0 +1,22 @@
+sample 2003-02 2026-07 payout rate 8.03%
+RV   diff saved 5.2832% rerun 5.2832%
+MIX  diff saved 4.3743% rerun 4.3743%
+W2   diff saved 0.3354% rerun 0.3354%
+cells where fixed 4% is not 'better': ['age60_local_rep', 'pub0.02_local_rep']
+
+Default path - 60/40 (x yearly contribution)
+  base_local        -2.86 worse  balance -20.0%
+  base_usd          -1.25 worse  balance -27.2%
+  d0.015_local      -1.97 worse  balance -16.2%
+  d0.045_local      -4.03 worse  balance -23.7%
+  mortalt_local     -2.88 worse  balance -20.0%
+  mortalt_usd       -1.23 worse  balance -27.2%
+  scale0.75_local   -3.57 worse  balance -28.7%
+  scale0.75_usd     -1.52 worse  balance -37.9%
+  pathb_local       -2.29 worse  balance -9.5%
+  pathb_usd         -1.02 worse  balance -13.8%
+merged verdict: worse
+
+Real return a year (US eq, local eq, 10y, cash)
+  Colombia: +6.9% +9.3% +5.3% +1.6%
+  Long US: +7.2% +7.2% +1.2% -0.2%

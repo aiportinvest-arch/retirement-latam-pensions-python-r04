@@ -1,0 +1,17 @@
+Pago de la renta vitalicia: 7.63%
+regla CE(guard.) CE(recalc.) p_min
+RP      1.430%    1.430%   33.6%
+RV      7.630%    7.630%  100.0%
+MIX     5.598%    5.598%  100.0%
+W2      1.513%    1.513%   77.3%
+LUMP    3.142%    3.142%   99.2%
+Retiro 95.5% a los 65: 4.18% = 0.955*4% + 0.045*8.01% = 4.18%
+RV    veredicto=better; celdas que cambian=ninguna
+MIX   veredicto=better; celdas que cambian=ninguna
+W2    veredicto=not distinguishable; celdas que cambian=['r-0.01', 'mortalt']
+LUMP  veredicto=better; celdas que cambian=ninguna
+
+Rendimiento real anual (acc. EE. UU.; acc. locales; bono 10a; corto)
+  Perú: +7.9% +13.4% +3.8% +0.7%
+  EE. UU. largo: +7.2% +7.2% +1.2% -0.2%
+Fondo 1 tras jubilarse: CE del retiro progr. 2.31% p_min 61%

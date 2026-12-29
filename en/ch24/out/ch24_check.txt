@@ -1,0 +1,10 @@
+108 cases, largest gap from stored 0.0e+00
+other income none  : progressive keeps more in 10 of 12, share 0.876-1.000
+other income median: progressive keeps more in  8 of 12, share 0.860-1.000
+other income high  : progressive keeps more in  1 of 12, share 0.829-0.968
+regressive share (real 4.41%) 0.938-0.966
+monthly taxable income R$   3000: tax R$     0.00
+monthly taxable income R$   5000: tax R$   153.38
+monthly taxable income R$   6000: tax R$   561.52
+monthly taxable income R$   7350: tax R$  1112.52
+monthly taxable income R$  12000: tax R$  2391.27

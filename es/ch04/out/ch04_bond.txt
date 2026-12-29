@@ -1,0 +1,8 @@
+tasa 6.0% -> 5.0%: bono +8.2442%
+tasa 6.0% -> 6.0%: bono +0.5000%
+tasa 6.0% -> 7.0%: bono -6.5649%
+US_EQ   nominal +0.4700%  real +0.0697%
+KR_EQ   nominal +1.4500%  real +1.0458%
+KR_BOND nominal +1.2427%  real +0.8394%
+CASH    nominal +0.4583%  real +0.0581%
+20% en acciones: nominal +1.1862%  real +0.7830%

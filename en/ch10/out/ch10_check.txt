@@ -1,0 +1,20 @@
+cl RV   cells  9 better                         match
+cl MIX  cells  9 better                         match
+cl W2   cells  9 worse (depends on assumption)  match
+mx RV   cells 10 better                         match
+mx MIX  cells 10 better                         match
+mx W2   cells 10 better                         match
+pe RV   cells  9 better                         match
+pe MIX  cells  9 better                         match
+pe W2   cells  9 not distinguishable (depends on assumption) match
+pe LUMP cells  9 better                         match
+co RV   cells  9 better                         match
+co MIX  cells  9 better                         match
+co W2   cells  9 better                         match
+
+Peru W2, 20 batches: mean 0.0830 pp, half-width 0.0056 pp
+rebuilt interval  [0.0774, 0.0886]
+interval in file  [0.0774, 0.0886]
+all-path point estimate 0.0828 pp
+
+synthetic-data test: PASS | same distribution, not distinguishable out of 20: 20

@@ -1,0 +1,7 @@
+Misma semilla dos veces : igual
+Misma semilla, otro orden: distinto
+Semilla más 1            : distinto
+Primeros 8 meses: [29, 30, 31, 32, 33, 34, 45, 46]
+Hash de la especificación: bb565462525d32c2
+Claves en otro orden     : bb565462525d32c2
+Un valor cambiado        : a0015b708c39f5f3

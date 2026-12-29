@@ -1,0 +1,5 @@
+rule      mean     CE  p_min   short
+A flat   5.00%  5.00% 100.0%  0.000%
+B bumpy  5.31%  3.67%  65.0%  0.125%
+C empty  4.89%  0.77%  55.0%  0.688%
+CE of B with weight 1/2 instead of 2/3: 4.04%

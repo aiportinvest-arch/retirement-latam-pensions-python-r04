@@ -1,0 +1,9 @@
+ganancia clara   [+0.355, +0.447] pp better
+ganancia mínima  [+0.011, +0.073] pp better
+pérdida clara    [-0.442, -0.347] pp worse
+
+better
+not distinguishable
+not distinguishable
+worse
+worse (depends on assumption)

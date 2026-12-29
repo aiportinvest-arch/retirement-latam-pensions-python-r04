@@ -1,0 +1,11 @@
+Muestra 2001-08 2026-08 301 meses
+B2 A: CE 0.776 p_min 1.000 ingreso p50 0.777
+B2 B: CE 0.207 p_min 0.033 ingreso p50 0.905
+B2 C: CE 0.277 p_min 0.000 ingreso p50 0.886
+B5 A: CE 0.879 p_min 1.000 ingreso p50 0.893
+B5 B: CE 0.605 p_min 0.668 ingreso p50 1.055
+B5 C: CE 0.634 p_min 0.000 ingreso p50 1.045
+A mediana: 62a 0.700 68a 0.790 75a 0.790 bajo 0.5: ninguno
+B mediana: 62a 0.700 68a 0.000 75a 1.240 bajo 0.5: 65~69
+Saldo 2 B: bajo 0.5 entre 62 y 69 en 100.0%
+Saldo 5 B: bajo 0.5 entre 62 y 69 en 36.3%

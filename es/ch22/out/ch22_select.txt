@@ -1,0 +1,3 @@
+Umbral del 10% de inflación 1.685, trayectorias elegidas 200
+Todas: +0.00873 ~ +0.00932 -> mejor
+Inflación alta: +0.00867 ~ +0.01047 -> mejor

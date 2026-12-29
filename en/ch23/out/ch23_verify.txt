@@ -1,0 +1,14 @@
+cl:RV-W4a:matched   5.04~ 5.05%p
+cl:RV-W4a:4pct      3.72~ 3.75%p
+mx:RV-W4a:matched   7.00~ 7.01%p
+mx:RV-W4a:4pct      4.05~ 4.08%p
+pe:RV-W4a:matched   6.96~ 6.97%p
+pe:RV-W4a:4pct      5.90~ 5.90%p
+co:RV-W4a:matched   7.07~ 7.07%p
+co:RV-W4a:4pct      4.14~ 4.18%p
+largest gap from the stored intervals 2.8e-17
+largest Holm-adjusted p 2.3e-39 (all 8 match stored)
+rerun flags (within 2 std errors of 0): 0
+dividend cell files: cl_local_dm_nat.json, cl_local_dp_nat.json
+Chile d-1.5 RV-W4a(4%) 3.80~3.83%p
+Chile d+1.5 RV-W4a(4%) 3.64~3.67%p
