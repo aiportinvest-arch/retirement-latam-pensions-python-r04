@@ -9,7 +9,7 @@ from pathlib import Path
 root = os.environ.get("AIPORT_ROOT")
 if not root:
     print("Without the research code, read "
-          "ch23_verify.txt")
+          "ch23/out/ch23_verify.txt")
     sys.exit(2)
 RES = Path(root) / "book_latam" / "results"
 T95 = 2.0930240544082634                    # t(19) 97.5%

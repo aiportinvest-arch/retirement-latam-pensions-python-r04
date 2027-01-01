@@ -8,7 +8,7 @@ from pathlib import Path
 
 root = os.environ.get("AIPORT_ROOT")
 if not root:
-    print("Sin el código de investigación, lea ch01_screen.txt")
+    print("Sin el código de investigación, lea ch01/out/ch01_screen.txt")
     sys.exit(2)
 path = Path(root) / "site" / "data" / "latam" / "latam.json"
 D = json.loads(path.read_text(encoding="utf-8"))

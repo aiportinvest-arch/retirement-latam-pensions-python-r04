@@ -8,7 +8,7 @@ from pathlib import Path
 
 root = os.environ.get("AIPORT_ROOT")
 if not root:
-    print("Sin el código de investigación, lea ch02_registry.txt")
+    print("Sin el código de investigación, lea ch02/out/ch02_registry.txt")
     sys.exit(2)
 B = Path(root) / "book_latam"
 lines = (B / "registry.jsonl").read_text(encoding="utf-8").splitlines()

@@ -7,7 +7,7 @@ from pathlib import Path
 
 root = os.environ.get("AIPORT_ROOT")
 if not root:
-    print("Sin el código de investigación, lea ch07_check.txt")
+    print("Sin el código de investigación, lea ch07/out/ch07_check.txt")
     sys.exit(2)
 sys.path.insert(0, str(Path(root) / "book_latam" / "experiments"))
 import latam as L  # noqa: E402  (antes que el motor)

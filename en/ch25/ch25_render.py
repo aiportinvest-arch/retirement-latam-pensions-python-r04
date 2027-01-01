@@ -1,6 +1,9 @@
 # Draw a small table keeping the book text as is (made-up table)
 import html
 import re
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 NAMES = {"RP": "Programmed withdrawal",     # code -> plain name
          "RV": "Life annuity"}

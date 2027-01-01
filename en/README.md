@@ -13,7 +13,7 @@ Scripts and their outputs, one folder per chapter. Scripts that read the researc
 | `ch05/` | Chapter 5. The Block Bootstrap | ch05_boot.py, ch05_paths.py |
 | `ch06/` | Chapter 6. Life Tables and Survival | ch06_qx.py, ch06_survival.py |
 | `ch07/` | Chapter 7. Pricing the Life Annuity | ch07_check.py, ch07_price.py |
-| `ch08/` | Chapter 8. Run the post-hoc checks | ch08_check.py, ch08_rules.py |
+| `ch08/` | Chapter 8. Withdrawal Rules | ch08_check.py, ch08_rules.py |
 | `ch09/` | Chapter 9. What We Measure | ch09_ce.py, ch09_check.py |
 | `ch10/` | Chapter 10. The Verdict Machine | ch10_check.py, ch10_verdict.py |
 | `ch11/` | Chapter 11. Chile: Programmed Withdrawal and Life Annuity | ch11_read_cl.py, ch11_toy_cells.py |

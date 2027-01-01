@@ -9,7 +9,7 @@ import numpy as np
 
 root = os.environ.get("AIPORT_ROOT")
 if not root:
-    print("Sin el código de investigación, lea ch05_paths.txt")
+    print("Sin el código de investigación, lea ch05/out/ch05_paths.txt")
     sys.exit(2)
 B = Path(root) / "book_latam"
 sys.path.insert(0, str(B / "experiments"))

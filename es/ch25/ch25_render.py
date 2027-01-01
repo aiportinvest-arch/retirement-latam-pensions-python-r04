@@ -1,6 +1,9 @@
 # Dibujar una tabla copiando el texto del libro (tabla ficticia)
 import html
 import re
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 NAMES = {"RP": "Retiro programado", "RV": "Renta vitalicia"}
 TABLE = {

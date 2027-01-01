@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = os.environ.get("AIPORT_ROOT")
 if not ROOT:
-    print("Sin el código de investigación: lea ch20_check.txt")
+    print("Sin el código de investigación: lea ch20/out/ch20_check.txt")
     sys.exit(2)
 ROOT = Path(ROOT)
 sys.path.insert(0, str(ROOT / "book_latam" / "experiments"))

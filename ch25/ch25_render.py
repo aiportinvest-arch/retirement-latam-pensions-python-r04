@@ -1,6 +1,9 @@
 # "책 표를 글자 그대로" 방식의 작은 표 그리기 (표준 라이브러리, 가상 표)
 import html
 import re
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 NAMES = {"RP": "계획 인출", "RV": "종신연금"}           # 기호 -> 쉬운 이름
 TABLE = {

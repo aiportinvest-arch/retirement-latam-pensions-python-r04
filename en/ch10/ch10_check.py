@@ -9,7 +9,7 @@ import numpy as np
 
 root = os.environ.get("AIPORT_ROOT")
 if not root:
-    print("No research code: read code/ch10_check.txt")
+    print("No research code: read ch10/out/ch10_check.txt")
     sys.exit(2)
 sys.path.insert(0, str(Path(root) / "book_latam" / "experiments"))
 import latam as L  # noqa: E402

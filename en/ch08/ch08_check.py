@@ -6,7 +6,7 @@ from pathlib import Path
 
 root = os.environ.get("AIPORT_ROOT")
 if not root:
-    print("No research code: read code/ch08_check.txt")
+    print("No research code: read ch08/out/ch08_check.txt")
     sys.exit(2)
 sys.path.insert(0, str(Path(root) / "book_latam" / "experiments"))
 import numpy as np  # noqa: E402

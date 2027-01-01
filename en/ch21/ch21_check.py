@@ -9,7 +9,7 @@ import numpy as np
 ROOT = os.environ.get("AIPORT_ROOT")
 if not ROOT:
     print("Without the research code, read "
-          "ch21_check.txt")
+          "ch21/out/ch21_check.txt")
     sys.exit(2)
 ROOT = Path(ROOT)
 sys.path.insert(0, str(ROOT / "book_latam" / "experiments"))

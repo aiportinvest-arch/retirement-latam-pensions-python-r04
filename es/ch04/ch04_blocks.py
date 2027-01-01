@@ -7,7 +7,7 @@ from pathlib import Path
 
 root = os.environ.get("AIPORT_ROOT")
 if not root:
-    print("Sin el código de investigación, lea ch04_blocks.txt")
+    print("Sin el código de investigación, lea ch04/out/ch04_blocks.txt")
     sys.exit(2)
 B = Path(root) / "book_latam"
 sys.path.insert(0, str(B / "experiments"))
